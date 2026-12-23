@@ -101,7 +101,7 @@ PulseAudio or PipeWire tools listed above. In the Ubuntu container, pass the GPU
 device (for example `--device /dev/dri`) and set `CLUSTR_DRI_PRIME`. Configure UNITY_EDITOR in the
 runner environment. Use one Unity job per checkout. Register the label as a host
 runner only on an isolated build machine; do not expose production credentials.
-The inspected existing Gitea runner advertises Ubuntu and kvant labels, but not
+The inspected existing Gitea runner advertises Ubuntu and host-named labels, but not
 the required licensed Unity label. Suitable runner registration and CI execution
 have not been demonstrated.
 The checked-in workflow is configuration, not a passing CI result. It runs the

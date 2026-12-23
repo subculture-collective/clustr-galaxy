@@ -17,7 +17,7 @@
 
 ## Scope, dependencies, and locked decisions
 
-This wave is Unity-only. Do not touch the Clustr database, backend repository, Kvant/Almaz jobs, migrations, API deployment, or production services. The live-data agent owns those systems. Development and all automated tests must work with the deterministic demo snapshot; the same gameplay services consume live stable IDs later without branching the rules.
+This wave is Unity-only. Do not touch the Clustr database, backend repository, development-host and production-server jobs, migrations, API deployment, or production services. The live-data agent owns those systems. Development and all automated tests must work with the deterministic demo snapshot; the same gameplay services consume live stable IDs later without branching the rules.
 
 This is intentionally two releasable slices:
 

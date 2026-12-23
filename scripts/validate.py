@@ -79,7 +79,7 @@ def overall(suites, expected_modes, compilation):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--unity", default=os.environ.get("UNITY_EDITOR", "/home/onnwee/Videos/6000.4.10f1/Editor/Unity"))
+    parser.add_argument("--unity", default=os.environ.get("UNITY_EDITOR", os.path.expanduser("~/Videos/6000.4.10f1/Editor/Unity")))
     parser.add_argument("--mode", choices=["EditMode", "PlayMode", "all"], default="all")
     args = parser.parse_args()
     root = pathlib.Path(__file__).resolve().parents[1]

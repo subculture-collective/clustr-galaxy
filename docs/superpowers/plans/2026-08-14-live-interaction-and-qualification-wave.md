@@ -50,8 +50,8 @@ Assert.Throws<InvalidOperationException>(() =>
 Run:
 
 ```bash
-/home/onnwee/Videos/6000.4.10f1/Editor/Unity -batchmode -nographics \
-  -projectPath /home/onnwee/Projects/subcult/clustr-galaxy \
+~/Videos/6000.4.10f1/Editor/Unity -batchmode -nographics \
+  -projectPath ~/Projects/subcult/clustr-galaxy \
   -runTests -testPlatform EditMode -testResults /tmp/clustr-wave-edit-red.xml \
   -logFile /tmp/clustr-wave-edit-red.log
 ```
