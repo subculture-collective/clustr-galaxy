@@ -33,7 +33,7 @@ Replace fixture systems with a pinned immutable Clustr snapshot while retaining 
 - Backend: public-handler integration tests cover filtering, overrides, raw-data preservation, scoped entity results, tree depth, deterministic ordering, and cursor conflicts; run migrations, spatial-catalog integration tests, and `go test ./...`.
 - Unity EditMode: URI pinning, paging, merge/deduplication, bot defense, checksum/cache/LRU/offline behavior, visual mapping, lazy replies, orbital bounds, and floating-origin math.
 - Unity PlayMode: overview -> region -> subreddit -> post -> thread, controller-only navigation, cached startup, request failures, rebasing, physics/targeting/trails/routes, URP, and Addressables in a Linux player.
-- Live: validate first on a database clone, then protected staging/Kvant behind revision-read flags. Compare sampled counts with source SQL. Production/public enablement requires separate approval.
+- Live: validate first on a database clone, then protected staging and the development host behind revision-read flags. Compare sampled counts with source SQL. Production/public enablement requires separate approval.
 - Performance: 10-minute bounded worst-case traversal; p95 CPU and GPU frame time below 16.7 ms, no steady-state managed allocation during ordinary flight, no non-loading main-thread stall above 50 ms, RAM below 4 GB, VRAM below 6 GB, warm offline overview within three seconds, cache at or below 10 GB.
 
 ## Safety and compatibility

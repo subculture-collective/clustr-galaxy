@@ -8,7 +8,7 @@ from contextlib import nullcontext
 from native_build import build_native
 root = pathlib.Path(__file__).resolve().parents[1]
 build_native(root)
-editor = os.environ.get("UNITY_EDITOR", "/home/onnwee/Videos/6000.4.10f1/Editor/Unity")
+editor = os.environ.get("UNITY_EDITOR", os.path.expanduser("~/Videos/6000.4.10f1/Editor/Unity"))
 sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
 def source_status(): return subprocess.check_output(["git", "status", "--porcelain"], cwd=root, text=True)
 initial_status = source_status()

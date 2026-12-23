@@ -751,7 +751,7 @@ The Ubuntu container's missing compiler is repaired by rebuilding the documented
 "No valid Unity Editor license found" before test discovery. Existing host license
 files were mounted read-only; no machine identity or licensing was bypassed.
 Evidence: `Builds/evidence/20260909T043033Z-clean-candidate/ubuntu-result.json`.
-The existing Gitea runner advertises Ubuntu and kvant labels, but not the required
+The existing Gitea runner advertises Ubuntu and host-named labels, but not the required
 licensed Unity label. Ubuntu licensing and CI activation remain actual external
 dependencies. Human testing remains deferred; the expanded beta is unqualified.
 

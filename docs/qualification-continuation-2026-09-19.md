@@ -13,7 +13,7 @@ The tested game source remains `6f2546b0a7192e2f3695ab11d048109033bfb2d4`;
 the later commit changes documentation only.
 
 The existing package is under
-`/home/onnwee/Work/subcult/clustr-galaxy/Builds/handoffs/6f2546b-free-assets`.
+`~/Work/subcult/clustr-galaxy/Builds/handoffs/6f2546b-free-assets`.
 This continuation does not replace its manifest, checksum inventory, reports or
 archive. The failed original full matrix and passing same-artifact stress repeat
 retain their separate verdicts, as described in [the completion ledger](beta-completion.md).
@@ -35,7 +35,7 @@ was produced. The container shares the host kernel; this is Ubuntu userland
 evidence, not a separate Ubuntu-kernel machine.
 
 Evidence root:
-`/home/onnwee/Work/subcult/clustr-galaxy/Builds/evidence/20260919T225110Z-remaining-gates`.
+`~/Work/subcult/clustr-galaxy/Builds/evidence/20260919T225110Z-remaining-gates`.
 See `preparation.json`, `ubuntu-result.json`, `ubuntu-console.log` and
 `source/Builds/validation/20260919T225111336308Z/summary.json`.
 
@@ -45,7 +45,7 @@ See `preparation.json`, `ubuntu-result.json`, `ubuntu-console.log` and
 exists for the pushed documentation commit. Job 15841 is **queued**, requests
 `unity-6000.4.10f1-linux`, has runner ID 0 and has executed no steps.
 The repository runner endpoint returned no repository runners. The inspected
-Kvant runner advertises Ubuntu and Kvant labels, but no Unity label. These
+The development-host runner advertises Ubuntu and host-named labels, but no Unity label. These
 observations do not inventory every organization or instance runner.
 
 Readbacks are retained in `actions-runners.json`,
@@ -68,7 +68,7 @@ No runner configuration or workflow was changed.
 
    ```sh
    python3 scripts/manual_acceptance.py \
-     --player /home/onnwee/Work/subcult/clustr-galaxy/Builds/handoffs/6f2546b-free-assets/release/ClustrGalaxy.x86_64 \
+     --player ~/Work/subcult/clustr-galaxy/Builds/handoffs/6f2546b-free-assets/release/ClustrGalaxy.x86_64 \
      --controller /dev/input/eventN \
      --window-system wayland \
      --resolution 1280x720
